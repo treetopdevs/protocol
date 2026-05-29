@@ -69,7 +69,7 @@
     "@types/ws": "^8.18.1",
     "loro-protocol": "workspace:*",
     "loro-adaptors": "workspace:*",
-    "ws": "^8.18.3"
+    "ws": "^8.20.1"
   },
   "devDependencies": {
     "@loro-dev/flock": "^1.1.1",
